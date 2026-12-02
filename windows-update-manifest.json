@@ -3,6 +3,6 @@
     "versionName":  "0.6.0",
     "apkUrl":  "https://github.com/IISonGokuII/DjoudinisIPPlayer-releases/releases/download/win-v0.6.0/DjoudiniTV-0.6.0.msi",
     "releaseNotes":  "DjoudiniTV Windows 0.6.0 (Build 13)\n\n- Vollautomatische Krypto-Aktivierung (BNB, BTC, ETH, SOL) mit Ed25519-Zertifikatsprüfung \u0026 automatischer Entsperrung\n- DesktopGuard Sicherheits-Vault (keine Klartext-Secrets, Anti-JDWP-Schutz) \u0026 Mainboard-/BIOS-Hardware-Hash\n- 3 neue Designs (OLED Pure, Royal Gold, Amethyst) + 2 neue Hintergründe (Royal, Amethyst)\n- Live-TV Vollbild-Sender- \u0026 EPG-Seitenleiste (Taste Links / Guide oder Button oben)\n- Alle 7 Sprachen bereinigt \u0026 aktualisiert + aktuelles Intro-Video (4.5)",
-    "minVersionCode":  1,
+    "minVersionCode":  13,
     "sha256":  "baba8d8b6c06ad411b2b2f42ba3bf5d55c14c76726c2fdc3f6fdb7987f743262"
 }
