@@ -1,0 +1,9 @@
+{
+    "versionCode":  63,
+    "versionName":  "4.6.1",
+    "apkUrl":  "https://github.com/IISonGokuII/DjoudinisIPPlayer-releases/raw/main/DjoudinisIPPlayer-4.6.1.apk",
+    "downloaderCode":  "9194946",
+    "releaseNotes":  "DjoudiniTV 4.6.1 (Build 63)\n\n- Automatische Krypto-Aktivierung (BNB, BTC, ETH, SOL) \u0026 TV-Auto-Entsperrung direkt nach Bestaetigung\n- Native C++ Sicherheitsschicht (libdjguard.so) + Ed25519 Lizenz-Signaturpruefung + R8-Hardening\n- Perfekte Hardware-Geraeteerkennung (Widevine TEE) gegen Duplikate \u0026 Trial-Resets\n- Alle 7 Sprachen aktualisiert (DE, EN, FR, ES, TR, AR, RU)",
+    "minVersionCode":  1,
+    "sha256":  "fb2865bc8b794d41c98b1f60cff4470d88471a094729b528766ed20452b06e38"
+}
