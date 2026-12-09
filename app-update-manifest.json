@@ -1,0 +1,9 @@
+{
+  "versionCode": 66,
+  "versionName": "4.7.1",
+  "apkUrl": "https://github.com/IISonGokuII/DjoudinisIPPlayer-releases/raw/main/DjoudinisIPPlayer-4.7.1.apk",
+  "downloaderCode": "9194946",
+  "releaseNotes": "DjoudiniTV 4.7.1 (Build 66)\n\n- Endzeit-Startbanner oben links behoben: zeigt beim Folgenwechsel immer sauber die neue Folge und blendet zuverlässig nach 7 Sekunden wieder aus\n- Verbessertes lokales Serien-Lernen für Intro UND Abspann (merkt sich auch +10s-Sprungserien über die Fernbedienung sowie den typischen Abspann am Folgenende als Median)\n- Android TV: Einmal OK drücken überspringt Intro/Abspann direkt (inkl. OK-Hinweis auf dem Skip-Button), Zurück blendet den Button aus",
+  "minVersionCode": 63,
+  "sha256": "0b6653104c50bb5afb6f96a687b26925cd9c47cc3812df9400b395c10906164a"
+}

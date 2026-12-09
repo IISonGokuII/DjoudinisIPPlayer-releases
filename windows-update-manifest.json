@@ -1,0 +1,8 @@
+{
+  "versionCode": 16,
+  "versionName": "0.7.1",
+  "apkUrl": "https://github.com/IISonGokuII/DjoudinisIPPlayer-releases/releases/download/win-v0.7.1/DjoudiniTV-0.7.1.msi",
+  "releaseNotes": "DjoudiniTV Windows 0.7.1 (Build 16)\n\n- Endzeit-Startbanner oben links behoben: zeigt beim Folgenwechsel immer sauber die neue Folge und blendet zuverlässig nach 7 Sekunden wieder aus\n- Verbessertes lokales Serien-Lernen für Intro UND Abspann (merkt sich auch +10s / Strg+Pfeil-Sprungserien sowie den typischen Abspann am Folgenende als Median)\n- Tastenkürzel S (oder Enter bei ausgeblendeter Leiste) überspringt Intro/Abspann direkt",
+  "minVersionCode": 13,
+  "sha256": "e91e510519f0fd801d83ff2ac4477ba393555c501eacfa8940aad70751e6a20b"
+}
