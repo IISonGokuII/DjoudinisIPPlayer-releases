@@ -1,0 +1,9 @@
+{
+  "versionCode": 67,
+  "versionName": "4.7.2",
+  "apkUrl": "https://github.com/IISonGokuII/DjoudinisIPPlayer-releases/raw/main/DjoudinisIPPlayer-4.7.2.apk",
+  "downloaderCode": "9194946",
+  "releaseNotes": "DjoudiniTV 4.7.2 (Build 67) – Pflicht-Update\n\n- Neues KarimCleverBot 4.7 Vorstellungsvideo mit allen Neuerungen seit 4.5\n- Endzeit-Startbanner oben links beim Folgenwechsel behoben (immer aktuelle Folge, sauberes 7-Sek.-Ausblenden)\n- Smart Intro-, Rückblick-, Abspann- & Post-Credits-Skip inkl. lokalem Lernen für Intro UND Abspann\n- Android TV: 1x OK überspringt Intro/Abspann direkt, Zurück blendet den Button aus\n- Live-Uhrzeit oben rechts & Schlaf-Timer „Bis Film- / Folgenende“",
+  "minVersionCode": 67,
+  "sha256": "7b7fb005e3c5580c9e38bbf350a60ec68ea0d36c38c2691474ae7bf0dd917a97"
+}

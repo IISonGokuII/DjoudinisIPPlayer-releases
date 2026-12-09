@@ -1,0 +1,8 @@
+{
+  "versionCode": 17,
+  "versionName": "0.7.2",
+  "apkUrl": "https://github.com/IISonGokuII/DjoudinisIPPlayer-releases/releases/download/win-v0.7.2/DjoudiniTV-0.7.2.msi",
+  "releaseNotes": "DjoudiniTV Windows 0.7.2 (Build 17) – Pflicht-Update\n\n- Neues KarimCleverBot 4.7 Vorstellungsvideo\n- Endzeit-Startbanner beim Folgenwechsel behoben (7-Sek.-Auto-Ausblenden)\n- Smart Intro- & Abspann-Skip (TheIntroDB v4 + libmpv MKV/MP4-Kapitel + lokales Intro- & Abspann-Lernen)\n- Direkt-Skip per Taste S oder Enter, Nächste Folge per N\n- Live-Uhrzeit oben rechts & Schlaf-Timer „Bis Film- / Folgenende“",
+  "minVersionCode": 17,
+  "sha256": "919eeb6f320b0727f51cf33f5c24a8f540cc9dce9f3ae667e1059ffe8a2dd853"
+}
