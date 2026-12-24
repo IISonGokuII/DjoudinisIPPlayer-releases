@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "0.7.2",
-  "apkUrl": "https://github.com/IISonGokuII/DjoudinisIPPlayer-releases/releases/download/win-v0.7.2/DjoudiniTV-0.7.2.msi",
-  "releaseNotes": "DjoudiniTV Windows 0.7.2 (Build 17) – Pflicht-Update\n\n- Neues KarimCleverBot 4.7 Vorstellungsvideo\n- Endzeit-Startbanner beim Folgenwechsel behoben (7-Sek.-Auto-Ausblenden)\n- Smart Intro- & Abspann-Skip (TheIntroDB v4 + libmpv MKV/MP4-Kapitel + lokales Intro- & Abspann-Lernen)\n- Direkt-Skip per Taste S oder Enter, Nächste Folge per N\n- Live-Uhrzeit oben rechts & Schlaf-Timer „Bis Film- / Folgenende“",
-  "minVersionCode": 17,
-  "sha256": "919eeb6f320b0727f51cf33f5c24a8f540cc9dce9f3ae667e1059ffe8a2dd853"
+  "versionCode": 20,
+  "versionName": "1.0.0",
+  "apkUrl": "https://github.com/IISonGokuII/DjoudinisIPPlayer-releases/releases/download/win-v1.0.0/DjoudiniTV-1.0.0.msi",
+  "releaseNotes": "DjoudiniTV Windows 1.0.0 (Build 20) – Pflicht-Update\n\nNEU\n- Aufnahmen komplett neu: jede Aufnahme mit Vorschaubild, Weiterschauen an der letzten Stelle, Gelöschtes mit einem Klick zurückholen\n- Geplante Aufnahmen auf einem Zeitstrahl, Überschneidungen sind rot markiert\n- Schnelle Senderliste (Pfeil links im laufenden Programm): Eine Auswahl schaltet um, und die Liste bleibt noch offen, um mehrere Sender hintereinander zu probieren\n- Neue Anleitungen mit Tastatur und Maus, dazu Hilfe bei Ton, Bild und Rucklern\n- Neue Startanimation, Weihnachtsdesign vom 24. bis 31. Dezember\n\nBESSER\n- Live-TV: Neue Verbindungen setzen an der letzten Stelle fort, Sender mit eigener Tonuhr bleiben nicht mehr stumm\n- Schwarzes Ersatzbild wird erkannt: verständliche Meldung statt schwarzem Bild\n- Umschalten folgt der Liste, aus der du kommst\n- Aufnahmen: Vorlauf und Nachlauf, Fortsetzen nach einer Störung, kein gespeichertes Schwarzbild\n- Zwei Aufnahmen zur selben Zeit: klare Frage mit drei Antworten, auch „Beides planen“; die zweite übernimmt ohne Pause\n- Wird das Programm oder der PC beendet, während eine Aufnahme läuft: Der fertige Teil bleibt ansehbar, danach geht es mit dem Rest der Sendung weiter\n- Mehrfachansicht: richtiges Bildformat, Vollbild und zurück ohne neue Auswahl\n- Mehrere Playlists: Programmübersicht je Playlist, automatische Sicherung, sichereres Kinderprofil\n- Sprachauswahl: alle Sprachen auf einer Seite, ein Klick genügt\n- Texte in allen sieben Sprachen durchgesehen: rund 600 Stellen berichtigt\n- Lizenz: Ein neues Gerät sperrt sich beim ersten Start nicht mehr, 30 Tage ohne Verbindung zum Lizenzportal",
+  "minVersionCode": 20,
+  "sha256": "85e9cc101249f3a0603c41133108be226bc0d8c320d07be39041d20244c2bbfd"
 }
